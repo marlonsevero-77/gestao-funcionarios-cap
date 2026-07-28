@@ -1,0 +1,23 @@
+{
+  "requires": {
+    "auth": {
+      "[development]": {
+        "kind": "mocked",
+        "users": {
+          "marlon": {
+            "password": "admin123",
+            "roles": ["Admin"]
+          },
+          "ana": {
+            "password": "viewer123",
+            "roles": ["Viewer"]
+          },
+          "joao": {
+            "password": "nada123",
+            "roles": []
+          }
+        }
+      }
+    }
+  }
+}
